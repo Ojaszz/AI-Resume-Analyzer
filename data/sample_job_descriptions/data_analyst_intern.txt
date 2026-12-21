@@ -1,0 +1,33 @@
+Data Analyst Intern
+
+About the role
+We are hiring a Data Analyst Intern to help the business team turn raw data into clear, decision-ready insights. You will work with product, operations and finance data and create dashboards that non-technical stakeholders can use.
+
+Required Skills:
+- Strong SQL for writing queries, joins and aggregations
+- Advanced Excel including pivot tables and lookups
+- pandas for data cleaning and transformation
+- Data Visualization best practices and clear chart selection
+- Statistics fundamentals: distributions, hypothesis testing and confidence intervals
+- Tableau or Power BI for dashboard development
+- Clear written communication of findings
+
+Preferred / Nice to have:
+- Python scripting beyond pandas, including NumPy
+- R for statistical analysis
+- ETL workflows and familiarity with data warehouses
+- Spark or Hadoop exposure for large datasets
+- Experience with PostgreSQL or MySQL
+- GitHub for sharing analysis notebooks
+
+Education:
+- Pursuing or recently completed a B.Tech / B.Sc degree in Data Science, Statistics, Computer Science, Economics or a related field
+
+Experience:
+- 0–1 years of experience through internships, academic projects or competitions
+- Any analytics project with a public dashboard or report is a plus
+
+Responsibilities:
+- Clean and validate datasets from multiple sources
+- Build dashboards and recurring reports
+- Analyse trends and present actionable recommendations

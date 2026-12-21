@@ -1,0 +1,32 @@
+AI/ML Engineer Intern
+
+About the role
+We are looking for a curious AI/ML Engineer Intern to join our applied machine learning team. You will help prepare datasets, train and evaluate models, and turn experiments into reproducible pipelines. You will work closely with senior engineers and present findings to the product team.
+
+Required Skills:
+- Strong Python programming and scripting for data tasks
+- Machine Learning fundamentals: supervised and unsupervised learning, model evaluation
+- pandas and NumPy for data cleaning and analysis
+- scikit-learn for building and validating baseline models
+- SQL for querying and joining data from relational databases
+- Git for version control and collaborative development
+- Clear communication of results through Matplotlib or similar visualization tools
+
+Preferred / Nice to have:
+- TensorFlow or PyTorch experience for deep learning projects
+- NLP or Computer Vision exposure through academic or personal projects
+- Familiarity with Docker, Linux and cloud platforms such as AWS
+- Experience with LLM, RAG or LangChain based applications
+- Jupyter notebooks and reproducible experiment tracking
+
+Education:
+- Pursuing or recently completed a B.Tech / B.Sc degree in Computer Science, Artificial Intelligence, Data Science or a related field
+
+Experience:
+- 0–1 years of relevant experience through internships, academic projects or research work
+- A portfolio of machine learning projects on GitHub is highly regarded
+
+Responsibilities:
+- Clean, explore and visualize datasets to identify useful signals
+- Train, tune and evaluate machine learning models
+- Document experiments and support deployment of model prototypes

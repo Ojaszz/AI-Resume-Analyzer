@@ -1,0 +1,288 @@
+/* Premium SaaS styling for AI Resume Analyzer & Job Matcher */
+
+:root {
+  --primary: #2563EB;
+  --primary-dark: #1D4ED8;
+  --accent: #7C3AED;
+  --ink: #0F172A;
+  --muted: #334155;
+  --surface: #FFFFFF;
+  --canvas: #F6F8FC;
+  --border: #E2E8F0;
+  --success: #0F9D58;
+  --danger: #DC2626;
+}
+
+[data-testid="stAppViewContainer"] {
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+[data-testid="stSidebar"] {
+  background: #FFFFFF;
+  border-right: 1px solid var(--border);
+}
+
+[data-testid="stHeader"] {
+  background: rgba(246, 248, 252, 0);
+}
+
+#MainMenu,
+footer,
+header[data-testid="stHeader"] {
+  visibility: hidden;
+}
+
+[data-testid="stSidebar"] .block-container {
+  padding-top: 1.2rem;
+}
+
+/* Typography */
+h1, h2, h3 {
+  color: var(--ink) !important;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+p, li, label {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* Streamlit's default radio/caption text is very light on white surfaces.
+   Force readable, near-black text everywhere in the app chrome. */
+[data-testid="stSidebar"] [data-testid="stRadio"] label,
+[data-testid="stSidebar"] [data-testid="stRadio"] p,
+[data-testid="stSidebar"] [data-testid="stRadio"] div,
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+  color: #0F172A !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label,
+[data-testid="stSidebar"] [data-testid="stRadio"] p {
+  font-weight: 600 !important;
+}
+
+/* Hero */
+.hero {
+  border-radius: 20px;
+  padding: 30px 34px;
+  background: linear-gradient(120deg, #1E3A8A 0%, #2563EB 45%, #7C3AED 100%);
+  color: #fff;
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.22);
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  color: #fff !important;
+  font-size: 2.15rem !important;
+  margin: 0 0 8px 0 !important;
+  line-height: 1.15;
+}
+
+.hero p {
+  color: #E0E7FF !important;
+  font-size: 0.98rem;
+  max-width: 760px;
+  margin: 0 0 16px 0;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  padding: 5px 13px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin: 0 8px 6px 0;
+  color: #fff;
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 22px rgba(15, 23, 42, 0.05);
+  margin-bottom: 16px;
+}
+
+.metric-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+}
+
+.metric-card.purple { border-top-color: var(--accent); }
+.metric-card.green  { border-top-color: var(--success); }
+.metric-card.orange { border-top-color: #F59E0B; }
+
+.metric-label {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.metric-value {
+  color: var(--ink);
+  font-size: 1.8rem;
+  font-weight: 750;
+  line-height: 1.1;
+  margin-top: 6px;
+}
+
+.metric-sub {
+  color: var(--muted);
+  font-size: 0.76rem;
+  margin-top: 4px;
+}
+
+.section-kicker {
+  color: var(--primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+}
+
+/* Chips */
+.chip {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 4px 11px;
+  margin: 3px 5px 3px 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: #EEF2FF;
+  color: #4338CA;
+  border: 1px solid #E0E7FF;
+}
+
+.chip-good {
+  background: #ECFDF5;
+  color: #047857;
+  border-color: #D1FAE5;
+}
+
+.chip-bad {
+  background: #FEF2F2;
+  color: #B91C1C;
+  border-color: #FEE2E2;
+}
+
+.chip-neutral {
+  background: #F1F5F9;
+  color: #475569;
+  border-color: #E2E8F0;
+}
+
+/* Notices */
+.info-box {
+  border-left: 4px solid var(--primary);
+  background: #EFF6FF;
+  border-radius: 10px;
+  padding: 12px 16px;
+  color: #1E3A8A;
+  font-size: 0.88rem;
+}
+
+.warn-box {
+  border-left: 4px solid #F59E0B;
+  background: #FFFBEB;
+  border-radius: 10px;
+  padding: 12px 16px;
+  color: #92400E;
+  font-size: 0.88rem;
+}
+
+.error-box {
+  border-left: 4px solid var(--danger);
+  background: #FEF2F2;
+  border-radius: 10px;
+  padding: 12px 16px;
+  color: #991B1B;
+  font-size: 0.88rem;
+}
+
+/* Buttons */
+div.stButton > button[kind="primary"] {
+  background: linear-gradient(120deg, var(--primary) 0%, var(--accent) 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 9px 20px;
+  font-weight: 650;
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.22);
+}
+
+div.stButton > button[kind="primary"]:hover {
+  background: linear-gradient(120deg, var(--primary-dark) 0%, #6D28D9 100%);
+  color: #fff;
+}
+
+div.stButton > button {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+/* Sidebar branding */
+.sidebar-brand {
+  font-size: 1.05rem;
+  font-weight: 750;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.sidebar-sub {
+  color: var(--muted);
+  font-size: 0.74rem;
+  margin-bottom: 18px;
+}
+
+.status-pill {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 650;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #ECFDF5;
+  color: #047857;
+  margin-right: 4px;
+}
+
+.status-pill.off {
+  background: #F1F5F9;
+  color: #94A3B8;
+}
+
+/* Misc */
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 18px 0;
+}
+
+[data-testid="stMetricValue"] {
+  color: var(--ink);
+}
+
+[data-testid="stExpander"] {
+  border: 1px solid var(--border) !important;
+  border-radius: 12px !important;
+  background: #fff;
+}
+
+ul.reco-list {
+  padding-left: 18px;
+  color: #334155;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}

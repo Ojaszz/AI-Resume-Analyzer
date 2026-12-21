@@ -1,0 +1,33 @@
+Python Developer Intern
+
+About the role
+Join our backend engineering team to build and maintain reliable web services and internal tools. This internship is ideal for a developer who enjoys clean APIs, practical problem solving and shipping small improvements every week.
+
+Required Skills:
+- Proficient Python programming with good understanding of data structures
+- Django or Flask for building web applications
+- REST API design, authentication and JSON based integrations
+- SQL and relational databases such as PostgreSQL or MySQL
+- Git and GitHub based workflows including branches and pull requests
+- HTML and CSS basics for working with templates
+- Linux command line familiarity
+
+Preferred / Nice to have:
+- FastAPI experience for modern async APIs
+- MongoDB or Redis exposure
+- Docker containerization and basic CI/CD pipelines
+- AWS or Azure familiarity
+- React basics for full-stack collaboration
+- Unit testing and code quality practices
+
+Education:
+- Pursuing or recently completed a B.Tech / B.Sc degree in Computer Science, Information Technology or a related discipline
+
+Experience:
+- 0–1 years of experience from internships, freelance work or personal projects
+- Please include links to GitHub repositories or live demos
+
+Responsibilities:
+- Implement API endpoints and backend features under mentor guidance
+- Write clean, documented and testable Python code
+- Debug issues and participate in code reviews
